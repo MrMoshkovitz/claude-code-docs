@@ -412,8 +412,8 @@
     "claude-projects.md": {
       "original_url": "https://code.claude.com/docs/en/claude-projects",
       "original_md_url": "https://code.claude.com/docs/en/claude-projects.md",
-      "hash": "2f2febb6f0061b9354765f71f59cca59fc5d98512865285f379722e103d77737",
-      "last_updated": "2026-11-28T21:01:40.221588"
+      "hash": "a9df0baca362e64b8e8ed8f533f26b724b84c93f3148421fe3e90d01fd12f3c3",
+      "last_updated": "2026-11-30T18:02:08.375417"
     },
     "claude-security.md": {
       "original_url": "https://code.claude.com/docs/en/claude-security",
@@ -556,8 +556,8 @@
     "desktop.md": {
       "original_url": "https://code.claude.com/docs/en/desktop",
       "original_md_url": "https://code.claude.com/docs/en/desktop.md",
-      "hash": "9ce0ce1f6ce678af884121489dc216656d3239bb4f9cbbc780183b6627899aae",
-      "last_updated": "2026-11-30T03:02:42.606038"
+      "hash": "40ac3d9ee04adc494f30a47ce6d5c9358756450eb0b536db64bfc001552e7dc4",
+      "last_updated": "2026-11-30T18:02:21.378036"
     },
     "desktop-ios-simulator.md": {
       "original_url": "https://code.claude.com/docs/en/desktop-ios-simulator",
@@ -598,8 +598,8 @@
     "env-vars.md": {
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "original_md_url": "https://code.claude.com/docs/en/env-vars.md",
-      "hash": "9099263dfb32a7400c9ec898ccd9d66d8aac603e0cb2e8b409d46459e0c25d2b",
-      "last_updated": "2026-11-28T21:01:56.842295"
+      "hash": "1ac3e1d949d09cee4bba173471f5edb659e348108c519bda0830926c3a83580d",
+      "last_updated": "2026-11-30T18:02:25.158764"
     },
     "errors.md": {
       "original_url": "https://code.claude.com/docs/en/errors",
@@ -946,62 +946,62 @@
     "plugins__mods__admin.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/mods/admin",
       "original_md_url": "https://code.claude.com/docs/en/plugins/mods/admin.md",
-      "hash": "abc6e597e7e85361b9a7f64ddb28d048b79f7350c530cd77565ce4912a77bade",
-      "last_updated": "2026-11-24T21:02:48.836166"
+      "hash": "e8c4e4b25eb0f068e80791167e15b21eb44c05b18313878fa30b717932d096dc",
+      "last_updated": "2026-11-30T18:02:56.503663"
     },
     "plugins__mods__api.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/mods/api",
       "original_md_url": "https://code.claude.com/docs/en/plugins/mods/api.md",
-      "hash": "d2dd4da75b0796f7ff2b47cba5935b726aea61bb25383dc56e85669ef1cecc43",
-      "last_updated": "2026-11-28T21:02:28.419769"
+      "hash": "edc250578731457892114db2e8624121b36bf7190ceb62e4220dfc45d6122bf5",
+      "last_updated": "2026-11-30T18:02:57.051090"
     },
     "plugins__mods__create.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/mods/create",
       "original_md_url": "https://code.claude.com/docs/en/plugins/mods/create.md",
-      "hash": "89dd52f97b5e246ce98ff5a177c8d66e0b15c5889cb8808ef4ccdcb6d13a9a41",
-      "last_updated": "2026-11-25T03:02:52.393132"
+      "hash": "5a1765cca5f4ba2991d922db259134f7dd0efd6ab3fa6c709d2438f2d42d2b7e",
+      "last_updated": "2026-11-30T18:02:57.590905"
     },
     "plugins__mods__events.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/mods/events",
       "original_md_url": "https://code.claude.com/docs/en/plugins/mods/events.md",
-      "hash": "0f7fe5d4a2e97720b33eca044a48d3576a029bcad25f350f4a17b8a9d48a4704",
-      "last_updated": "2026-11-28T21:02:29.492610"
+      "hash": "d79df26e79bc5e0476c7e308a4b16965099cde5e866d16412248f64be76e6e6b",
+      "last_updated": "2026-11-30T18:02:58.127795"
     },
     "plugins__mods__gallery.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/mods/gallery",
       "original_md_url": "https://code.claude.com/docs/en/plugins/mods/gallery.md",
-      "hash": "48ce6b6a2b4f7cc603324e710f4354a1b3c665fa3c1054915b5da3748a9b51ec",
-      "last_updated": "2026-11-23T21:02:28.823895"
+      "hash": "9ca689de41eb3b59ef3be7e5765a8792955ca0446ac1a1ca99c15448f4b1c759",
+      "last_updated": "2026-11-30T18:02:58.660004"
     },
     "plugins__mods__interface.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/mods/interface",
       "original_md_url": "https://code.claude.com/docs/en/plugins/mods/interface.md",
-      "hash": "956583b2c37252ab8247151f4966de04755be4ce596a8cc6c7ac188b934c4cf4",
-      "last_updated": "2026-11-29T00:05:21.630504"
+      "hash": "a7550db9d09b10ec8600ccd55738e2d8cf3042899d1028d9620d7e4bb6a863fa",
+      "last_updated": "2026-11-30T18:02:59.203845"
     },
     "plugins__mods__overview.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/mods/overview",
       "original_md_url": "https://code.claude.com/docs/en/plugins/mods/overview.md",
-      "hash": "f21a6c66135d091594be096e5810e4935c69c0c575e00ca0c5d422c40f0c59ad",
-      "last_updated": "2026-11-25T03:02:54.716753"
+      "hash": "b0343a91a97f040233e5414cebb49156297a696b2101174089644cba22f7c58f",
+      "last_updated": "2026-11-30T18:02:59.736295"
     },
     "plugins__mods__reference.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/mods/reference",
       "original_md_url": "https://code.claude.com/docs/en/plugins/mods/reference.md",
-      "hash": "f2c9559eb75331db11898f1d57d18b06c354580857424f13a57056a1be2a50ec",
-      "last_updated": "2026-11-28T21:02:31.633569"
+      "hash": "9e6c46ca27005b77753740e33df94d578f59300fe6dbc4e8f049b748a7b74156",
+      "last_updated": "2026-11-30T18:03:00.272246"
     },
     "plugins__mods__test.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/mods/test",
       "original_md_url": "https://code.claude.com/docs/en/plugins/mods/test.md",
-      "hash": "fab0d9574a4c7f59651b389816de3e4c6f0a4e8f7663ce893b6bfc8678e908d2",
-      "last_updated": "2026-11-25T03:02:55.806350"
+      "hash": "0f99e2b6bc11147c8e646bdd25058f0aa9038fccd350db3475ffceb0c0e53dce",
+      "last_updated": "2026-11-30T18:03:00.814949"
     },
     "plugins__mods__troubleshoot.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/mods/troubleshoot",
       "original_md_url": "https://code.claude.com/docs/en/plugins/mods/troubleshoot.md",
-      "hash": "6a78f334afcd5fe2c9cc094348e2042ff7f53e0292fe8a2ac8119f5555c5d010",
-      "last_updated": "2026-11-25T03:02:56.377070"
+      "hash": "6e0454a28e89e271fe8f2725f6c0ca3d88af884014ff1b215184910082b37b2b",
+      "last_updated": "2026-11-30T18:03:01.357840"
     },
     "plugins__org.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/org",
@@ -1096,8 +1096,8 @@
     "routines.md": {
       "original_url": "https://code.claude.com/docs/en/routines",
       "original_md_url": "https://code.claude.com/docs/en/routines.md",
-      "hash": "46cc3bc81d651d90f63e85a1b7c20947b4963d30f492fb1246f9fe2164620ae6",
-      "last_updated": "2026-11-29T00:05:36.890991"
+      "hash": "d56e28b11542a36cdad27746259d07964e6491c228e0e377c2b45fdf90950d0e",
+      "last_updated": "2026-11-30T18:03:09.977668"
     },
     "sandbox-environments.md": {
       "original_url": "https://code.claude.com/docs/en/sandbox-environments",
@@ -1192,8 +1192,8 @@
     "settings-example.md": {
       "original_url": "https://code.claude.com/docs/en/settings-example",
       "original_md_url": "https://code.claude.com/docs/en/settings-example.md",
-      "hash": "9b76b3d42abb3cb0a46232ce39a2ee2399022dfb712b4bc08be4442bc20bbdea",
-      "last_updated": "2026-11-25T06:04:40.739145"
+      "hash": "fd699e5daecdf8fb761bb772b9fad08fa5b9d589d14e2bcded7263f3ae251b8b",
+      "last_updated": "2026-11-30T18:03:18.569330"
     },
     "settings-reference.md": {
       "original_url": "https://code.claude.com/docs/en/settings-reference",
@@ -1228,8 +1228,8 @@
     "skills.md": {
       "original_url": "https://code.claude.com/docs/en/skills",
       "original_md_url": "https://code.claude.com/docs/en/skills.md",
-      "hash": "1397959cc8633f421c4ca9054848653c203c3fbcb771335ff84d865eefcc9f83",
-      "last_updated": "2026-11-29T00:05:52.832778"
+      "hash": "b6517de87fc9dfe8fbc0a8d43985adc2a5b6517a9f79207791da941740986643",
+      "last_updated": "2026-11-30T18:03:21.837927"
     },
     "slack.md": {
       "original_url": "https://code.claude.com/docs/en/slack",
@@ -1252,8 +1252,8 @@
     "terminal-config.md": {
       "original_url": "https://code.claude.com/docs/en/terminal-config",
       "original_md_url": "https://code.claude.com/docs/en/terminal-config.md",
-      "hash": "6583cce3568612966bb50c24d39a9ee7412795cdcaf8c6cce7d47e50e8310a9a",
-      "last_updated": "2026-11-23T21:02:54.954556"
+      "hash": "ff6b0f2d6dc9561d9f98590ad3c06654b8440ea389a53aa7b30e80417b6e4b91",
+      "last_updated": "2026-11-30T18:03:23.987217"
     },
     "third-party-integrations.md": {
       "original_url": "https://code.claude.com/docs/en/third-party-integrations",
@@ -1270,8 +1270,8 @@
     "troubleshoot-install.md": {
       "original_url": "https://code.claude.com/docs/en/troubleshoot-install",
       "original_md_url": "https://code.claude.com/docs/en/troubleshoot-install.md",
-      "hash": "49e94c86f96d7ea5519a4d034327ad3967c3b561526a6e2a5ed641f8e0858787",
-      "last_updated": "2026-11-25T03:03:21.709809"
+      "hash": "318f1d502d3222e13fcef15ce294dbc2d8c1692a527598d803a9d534e1b38280",
+      "last_updated": "2026-11-30T18:03:25.601123"
     },
     "troubleshooting.md": {
       "original_url": "https://code.claude.com/docs/en/troubleshooting",
@@ -1323,8 +1323,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-11-30T15:03:37.287716",
-    "fetch_duration_seconds": 130.689375,
+    "last_fetch_completed": "2026-11-30T18:03:29.961557",
+    "fetch_duration_seconds": 121.777972,
     "total_pages_discovered": 220,
     "pages_fetched_successfully": 221,
     "pages_failed": 0,
@@ -1334,7 +1334,7 @@
     "total_files": 220,
     "fetch_tool_version": "3.0"
   },
-  "last_updated": "2026-11-30T15:03:37.287744",
+  "last_updated": "2026-11-30T18:03:29.961585",
   "base_url": "https://raw.githubusercontent.com/MrMoshkovitz/claude-code-docs/main/docs/",
   "github_repository": "MrMoshkovitz/claude-code-docs",
   "github_ref": "main",
