@@ -160,7 +160,13 @@ Add `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE` with the value `0` to your [managed set
 }
 ```
 
-If your users can connect through a cloud provider, deploy this setting through [MDM or a managed settings file](https://code.claude.com/docs/en/managed-settings.md#delivery-mechanisms). A user who sets a provider variable such as `CLAUDE_CODE_USE_BEDROCK` in their shell or user settings can start Code Mode without receiving [server-managed settings](https://code.claude.com/docs/en/server-managed-settings.md#platform-availability).
+> [!WARNING]
+>
+> If you already deploy a policy through MDM or a managed settings file, add the variable to its `env` block, and to any [server-managed settings](https://code.claude.com/docs/en/server-managed-settings.md) that already deliver a policy. If you put the variable in a new [higher-ranked source](https://code.claude.com/docs/en/managed-settings.md#how-claude-code-combines-managed-sources), such as server-managed settings, Claude Code ignores your existing policy's permission rules and most of its other settings [by default](https://code.claude.com/docs/en/managed-settings.md#compose-every-managed-source).
+>
+> If your MDM policy or file sets a [policy helper](https://code.claude.com/docs/en/managed-settings.md#compute-the-policy-with-a-helper-program), also add the variable to the `env` block of each [`managedSettings` object](https://code.claude.com/docs/en/settings-reference#write-the-helper-output) that the helper already outputs.
+
+If your users can connect through a cloud provider, deploy the variable through [MDM or a managed settings file](https://code.claude.com/docs/en/managed-settings.md#delivery-mechanisms). A user who sets a provider variable such as `CLAUDE_CODE_USE_BEDROCK` in their shell or user settings can start Code Mode without receiving [server-managed settings](https://code.claude.com/docs/en/server-managed-settings.md#platform-availability).
 
 Users who are in a Code Mode session stay in it until they exit or restart Claude Code. After that, your users start without Code Mode and can't resume their Code Mode sessions while the `0` is in place. You can't turn on Code Mode for your users from managed settings.
 

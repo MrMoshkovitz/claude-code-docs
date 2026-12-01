@@ -430,8 +430,8 @@
     "cli-reference.md": {
       "original_url": "https://code.claude.com/docs/en/cli-reference",
       "original_md_url": "https://code.claude.com/docs/en/cli-reference.md",
-      "hash": "da4c034c874ed3f5f36fb007749ef82c586f6c7e04bf9ec3c3d8849fff45a77d",
-      "last_updated": "2026-11-28T21:01:41.821557"
+      "hash": "3d69f8deb7b61573a40af6a191e1f14a337c68fd7ce2f13e33c2f5032031fdee",
+      "last_updated": "2026-12-01T15:02:34.201666"
     },
     "cloud-environments.md": {
       "original_url": "https://code.claude.com/docs/en/cloud-environments",
@@ -442,8 +442,8 @@
     "code-mode.md": {
       "original_url": "https://code.claude.com/docs/en/code-mode",
       "original_md_url": "https://code.claude.com/docs/en/code-mode.md",
-      "hash": "b8d08ce7ef96ef8d1df00fb316d1db01700a72419fdcd9c918f760be090b12ae",
-      "last_updated": "2026-12-01T03:02:12.425601"
+      "hash": "a21aa74e97212103b45f074a31fb9c623a8c9e5a0d12b60918d1837b58c59b02",
+      "last_updated": "2026-12-01T15:02:35.280048"
     },
     "code-review.md": {
       "original_url": "https://code.claude.com/docs/en/code-review",
@@ -598,8 +598,8 @@
     "env-vars.md": {
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "original_md_url": "https://code.claude.com/docs/en/env-vars.md",
-      "hash": "f93e8a3abd3cbd5c535fafc8c9e04f9dd9d43b6e138cc0b8c6beedd709a0f573",
-      "last_updated": "2026-12-01T03:02:26.914945"
+      "hash": "78bc721ea89cf94a84af62d70ef78b26fee9815f825beb50d2475b8c0c26f801",
+      "last_updated": "2026-12-01T15:02:49.238974"
     },
     "errors.md": {
       "original_url": "https://code.claude.com/docs/en/errors",
@@ -778,8 +778,8 @@
     "mcp.md": {
       "original_url": "https://code.claude.com/docs/en/mcp",
       "original_md_url": "https://code.claude.com/docs/en/mcp.md",
-      "hash": "5cb69a8c51e0503348cc22b017262567c284392409196b27ba6f3d3503087446",
-      "last_updated": "2026-11-28T21:02:12.950305"
+      "hash": "06e368e39fcafb65a69cf034e66b6cd1ccb1fc4125af584fb85f53b1f205ad01",
+      "last_updated": "2026-12-01T15:03:05.420032"
     },
     "mcp-quickstart.md": {
       "original_url": "https://code.claude.com/docs/en/mcp-quickstart",
@@ -1323,8 +1323,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-01T12:03:47.697248",
-    "fetch_duration_seconds": 118.404662,
+    "last_fetch_completed": "2026-12-01T15:03:53.890215",
+    "fetch_duration_seconds": 118.242621,
     "total_pages_discovered": 220,
     "pages_fetched_successfully": 221,
     "pages_failed": 0,
@@ -1334,7 +1334,7 @@
     "total_files": 220,
     "fetch_tool_version": "3.0"
   },
-  "last_updated": "2026-12-01T12:03:47.697288",
+  "last_updated": "2026-12-01T15:03:53.890244",
   "base_url": "https://raw.githubusercontent.com/MrMoshkovitz/claude-code-docs/main/docs/",
   "github_repository": "MrMoshkovitz/claude-code-docs",
   "github_ref": "main",
