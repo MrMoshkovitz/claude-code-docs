@@ -346,8 +346,8 @@
     "chrome.md": {
       "original_url": "https://code.claude.com/docs/en/chrome",
       "original_md_url": "https://code.claude.com/docs/en/chrome.md",
-      "hash": "7f8f2538d799ff9de78c2219888ba846b0858eb697c7e2494f535d4a7ebbea57",
-      "last_updated": "2026-11-29T03:01:48.973225"
+      "hash": "f6e0e179713d8bdebf1eaa07317a452a6d3847f4b43b04934f4a010e3efa3eee",
+      "last_updated": "2026-12-03T12:02:26.361676"
     },
     "claude-apps-gateway.md": {
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway",
@@ -838,8 +838,8 @@
     "permission-modes.md": {
       "original_url": "https://code.claude.com/docs/en/permission-modes",
       "original_md_url": "https://code.claude.com/docs/en/permission-modes.md",
-      "hash": "be7eb7852cd7477fb24fbda925aa787520024fa5efd765781a861787ad860656",
-      "last_updated": "2026-12-03T09:02:53.177043"
+      "hash": "62ab71fd96850a41e3823f3f6cf03e2f735c5f63bae3836da5b1e2cf369c859b",
+      "last_updated": "2026-12-03T12:03:11.072374"
     },
     "permissions.md": {
       "original_url": "https://code.claude.com/docs/en/permissions",
@@ -1288,8 +1288,8 @@
     "vs-code.md": {
       "original_url": "https://code.claude.com/docs/en/vs-code",
       "original_md_url": "https://code.claude.com/docs/en/vs-code.md",
-      "hash": "28cf085a91432d4675b769f7044d842e11c01e4c23be5d93279b9ed51c0ac0a1",
-      "last_updated": "2026-12-03T09:03:33.884205"
+      "hash": "f5aa8cef48c400748a2ddf6918aac32df3e2550b5725321156e6deb7f6935711",
+      "last_updated": "2026-12-03T12:03:51.899081"
     },
     "web-quickstart.md": {
       "original_url": "https://code.claude.com/docs/en/web-quickstart",
@@ -1317,8 +1317,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-03T09:03:36.092575",
-    "fetch_duration_seconds": 118.934762,
+    "last_fetch_completed": "2026-12-03T12:03:54.101900",
+    "fetch_duration_seconds": 119.228516,
     "total_pages_discovered": 219,
     "pages_fetched_successfully": 220,
     "pages_failed": 0,
@@ -1328,7 +1328,7 @@
     "total_files": 219,
     "fetch_tool_version": "3.0"
   },
-  "last_updated": "2026-12-03T09:03:36.092600",
+  "last_updated": "2026-12-03T12:03:54.101938",
   "base_url": "https://raw.githubusercontent.com/MrMoshkovitz/claude-code-docs/main/docs/",
   "github_repository": "MrMoshkovitz/claude-code-docs",
   "github_ref": "main",
