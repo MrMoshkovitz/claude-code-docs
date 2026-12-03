@@ -16,7 +16,7 @@ Except for [Wrapper and IDE errors](#wrapper-and-ide-errors), which the launchin
 
 ## Find your error
 
-Match the message you see to a section below.
+The following table lists error messages and the section or step for each.
 
 | Message | Section |
 | :- | :- |
@@ -4795,7 +4795,7 @@ When you try to disable a plugin that a required plugin depends on, Claude Code 
 
 **What to do:**
 
-* Ask an admin of your claude.ai organization to change the plugin's required status on claude.ai
+* Ask an Owner of your claude.ai organization to change the plugin's required status in [**Organization settings > Plugins & skills**](https://claude.ai/admin-settings/skills?tab=inventory)
 
 ### Plugin was not uninstalled
 
@@ -5615,7 +5615,7 @@ You attached to a session that you [moved to the background](https://code.claude
 This session has no saved transcript — it was stopped before its first response finished. If it was backgrounded from another conversation, that one is still intact; `claude respawn <id>` starts this one fresh.
 ```
 
-Opening the same session's row in [agent view](https://code.claude.com/docs/en/agent-view.md) shows `Press enter again to restart this session fresh` below the list instead, and a second `Enter` on the row restarts the session with an empty conversation.
+Opening the same session's row in [agent view](https://code.claude.com/docs/en/agent-view.md) shows `Press Enter again to restart this session fresh` below the list instead, and a second `Enter` on the row restarts the session with an empty conversation.
 
 **What to do:**
 

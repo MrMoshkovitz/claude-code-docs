@@ -273,7 +273,7 @@ A subagent with `isolation: worktree` runs its Bash and PowerShell commands insi
 
 This working-directory check covers the whole repository containing the directory you launched Claude Code from. When your session runs in a linked [worktree](https://code.claude.com/docs/en/worktrees.md) of its own, the check also covers the main checkout that worktree is linked from.
 
-For Bash commands, Claude Code also checks the command itself in two ways:
+For Bash commands, Claude Code also checks the command itself:
 
 * It blocks a command that redirects git into the main checkout.
 * It refuses a command when it can't verify from the command text that any git the command runs stays inside the worktree, for example when the command name is computed at runtime.

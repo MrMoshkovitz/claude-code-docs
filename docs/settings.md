@@ -317,7 +317,9 @@ Two things keep a key in `.claude/settings.json` from applying for everyone who 
 
 ### Exceptions to managed settings precedence
 
-For a few keys whose values restrict a session, Claude Code honors a restrictive value from a scope that otherwise couldn't override managed settings. Find the key in this table to see which value it honors and from where.
+For a few keys whose values restrict a session, Claude Code honors a restrictive value from a scope that otherwise couldn't override managed settings.
+
+The following table lists those keys, the value Claude Code honors, and from where:
 
 | Key | Value Claude Code honors | Notes |
 | :- | :- | :- |

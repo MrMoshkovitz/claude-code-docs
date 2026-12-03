@@ -74,7 +74,9 @@ You can configure MCP servers in code when calling `query()`, or in a `.mcp.json
 
 ### Add a server in code
 
-Pass MCP servers directly in the `mcpServers` option. This example starts a local filesystem MCP server for `/Users/me/projects`. Replace that path with a directory on your machine:
+Pass MCP servers directly in the `mcpServers` option. The example below starts a local filesystem MCP server. The path in `args` has to exist for the server to start.
+
+Replace `/Users/me/projects` with your session's [working directory](https://code.claude.com/docs/en/agent-sdk/configuration.md#set-the-working-directory):
 
 ```typescript TypeScript theme={null}
 import { query } from "@anthropic-ai/claude-agent-sdk";
