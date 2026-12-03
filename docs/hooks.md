@@ -430,7 +430,7 @@ These fields apply to all hook types:
 
 The `if` field holds exactly one permission rule. There is no `&&`, `||`, or list syntax for combining rules; to apply multiple conditions, define a separate hook handler for each.
 
-In an `if` condition for a file tool, a single-segment directory pattern like `"Edit(src/**)"` matches only the `src` directory in the working directory and the files under it. To match a directory named `src` at any depth, write `"Edit(**/src/**)"`.
+In an `if` condition for a file tool, a `dir/**` pattern such as `"Edit(src/**)"` matches only the `src` directory in the working directory and the files under it. To match a directory named `src` at any depth, write `"Edit(**/src/**)"`.
 
 #### How `if` patterns match Bash commands
 
@@ -1923,11 +1923,12 @@ Your [PostToolUse hook](#posttooluse) then receives the changed files in `tool_r
 >
 > The list is best effort and in public beta. Claude Code can miss a change, include a file that another process changed at the same time, or stop at its size limits. The field shape may change. Use the list to find what to review, not to enforce a policy.
 
-`changedFiles` and `files` list what the command changed; the remaining fields say how complete and how reliable that list is.
+The `changedFiles`, `createdFiles`, `deletedFiles`, and `files` fields list what the command changed.
 
 | Field | Type | Example | Description |
 | :- | :- | :- | :- |
 | `changedFiles` | array | `["/path/to/src/app.ts"]` | Absolute paths of the files the command changed, at most 200. Present whenever `files` holds a diff or `moreFiles` is above zero |
+| `createdFiles`, `deletedFiles` | array | `["/path/to/src/new.ts"]` | The paths in `changedFiles` that Claude Code can tell were created or deleted. Each field is absent when empty. Requires Claude Code v2.1.335 or later |
 | `files` | array | `[{"filePath": "/path/to/src/app.ts", "hunks": [...]}]` | Diffs of up to 5 changed files, for display. `created` or `deleted` is `true` for a file the command added or removed |
 | `moreFiles` | number | `2` | Count of changed files with no diff in `files` |
 | `unavailable` | boolean | `true` | Set when the diff is incomplete or couldn't be taken |
