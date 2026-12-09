@@ -598,8 +598,8 @@
     "env-vars.md": {
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "original_md_url": "https://code.claude.com/docs/en/env-vars.md",
-      "hash": "80dc9df0399e3d06b2e277f489a46fe36cd561a750bde16995a6ee32fd720f8b",
-      "last_updated": "2026-12-08T21:01:56.611380"
+      "hash": "38445ed6923d027cfcfe0f9b1f26d49b2c16e1c265e985cb8ecf182c61b4cabf",
+      "last_updated": "2026-12-09T18:02:22.119835"
     },
     "errors.md": {
       "original_url": "https://code.claude.com/docs/en/errors",
@@ -658,8 +658,8 @@
     "gitlab-ci-cd.md": {
       "original_url": "https://code.claude.com/docs/en/gitlab-ci-cd",
       "original_md_url": "https://code.claude.com/docs/en/gitlab-ci-cd.md",
-      "hash": "1a1a189b574c688677aeacfb59a79f4003a7f0f5e1b63dafcbf90677180762c6",
-      "last_updated": "2026-11-29T03:02:16.793227"
+      "hash": "3f55e2765d87e229999f8b478bd3890689d625598d8e3bcccce3f9a1add79cf6",
+      "last_updated": "2026-12-09T18:02:27.644745"
     },
     "glossary.md": {
       "original_url": "https://code.claude.com/docs/en/glossary",
@@ -694,14 +694,14 @@
     "hooks.md": {
       "original_url": "https://code.claude.com/docs/en/hooks",
       "original_md_url": "https://code.claude.com/docs/en/hooks.md",
-      "hash": "5a6948cbc4d050c49231caf3850fd893ed193248ece497e5e1857f30bbfe0e03",
-      "last_updated": "2026-12-07T21:02:00.428592"
+      "hash": "b74869e8106fc6d2cad347c5f2bfb942dfad726cc18b9b642f14b3ec16bcf4fa",
+      "last_updated": "2026-12-09T18:02:30.988747"
     },
     "hooks-guide.md": {
       "original_url": "https://code.claude.com/docs/en/hooks-guide",
       "original_md_url": "https://code.claude.com/docs/en/hooks-guide.md",
-      "hash": "d449ad5ed34daa6ae1198c98c9837a00bdbb5655737e8ba07cd97b5fd63350fe",
-      "last_updated": "2026-12-05T00:04:28.541082"
+      "hash": "796ec60875ffd3301e57439cf0bfc664d2ad53ddb9ab76da0097d2d586af31f4",
+      "last_updated": "2026-12-09T18:02:31.542402"
     },
     "how-claude-code-works.md": {
       "original_url": "https://code.claude.com/docs/en/how-claude-code-works",
@@ -808,8 +808,8 @@
     "model-config.md": {
       "original_url": "https://code.claude.com/docs/en/model-config",
       "original_md_url": "https://code.claude.com/docs/en/model-config.md",
-      "hash": "8b1565b2169d60cf49291d9d714093dcb4373207622073abf92016c087f489ec",
-      "last_updated": "2026-12-07T15:02:32.136647"
+      "hash": "3712fbfdeeb4e8602e9c40d46c604100937d135bb83377a8efcee66f8dc0fcaa",
+      "last_updated": "2026-12-09T18:02:41.413019"
     },
     "monitoring-usage.md": {
       "original_url": "https://code.claude.com/docs/en/monitoring-usage",
@@ -1240,8 +1240,8 @@
     "sub-agents.md": {
       "original_url": "https://code.claude.com/docs/en/sub-agents",
       "original_md_url": "https://code.claude.com/docs/en/sub-agents.md",
-      "hash": "4ad3e7ac4a0098f053eefcb1e60a63481cfcd76b91777ebe6b438fa59856bd1c",
-      "last_updated": "2026-12-09T00:05:15.083827"
+      "hash": "729d4d389546d5488a5984e7cd4e762b8a40c093d3efbab23e5ea8c485313f02",
+      "last_updated": "2026-12-09T18:03:20.800933"
     },
     "terminal-config.md": {
       "original_url": "https://code.claude.com/docs/en/terminal-config",
@@ -1317,8 +1317,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-09T15:03:36.830996",
-    "fetch_duration_seconds": 122.230882,
+    "last_fetch_completed": "2026-12-09T18:03:27.429423",
+    "fetch_duration_seconds": 120.438113,
     "total_pages_discovered": 219,
     "pages_fetched_successfully": 220,
     "pages_failed": 0,
@@ -1328,7 +1328,7 @@
     "total_files": 219,
     "fetch_tool_version": "3.0"
   },
-  "last_updated": "2026-12-09T15:03:36.831025",
+  "last_updated": "2026-12-09T18:03:27.429450",
   "base_url": "https://raw.githubusercontent.com/MrMoshkovitz/claude-code-docs/main/docs/",
   "github_repository": "MrMoshkovitz/claude-code-docs",
   "github_ref": "main",
