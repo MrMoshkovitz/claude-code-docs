@@ -336,6 +336,19 @@ The `Prompt cache (main)` line also names the likely cause of the last miss when
 
 For visibility across an organization, the OpenTelemetry exporter reports cache read and creation tokens per user and session. See [Monitor usage](https://code.claude.com/docs/en/monitoring-usage.md) for the metric and event attribute reference.
 
+### Check the prompt cache in VS Code
+
+In the [VS Code extension](https://code.claude.com/docs/en/vs-code.md), the chat panel's prompt box tracks how much time the prompt cache has left.
+
+**Prompt cache clock**: a clock icon in the prompt box estimates how much time the conversation's [prompt cache](#how-the-cache-is-organized) has left before it expires. It counts down from the cache's five-minute or one-hour [lifetime](#cache-lifetime), and each response that uses the cache restarts the countdown. Apart from compaction, the [actions that invalidate the cache](#actions-that-invalidate-the-cache) don't reset the clock.
+
+Where you see the minutes left in the countdown depends on the **New Look** setting:
+
+* With the [**New Look** setting](https://code.claude.com/docs/en/vs-code-settings.md#turn-the-new-look-on-or-off) off, the icon shows the minutes left during the countdown, such as **12m**.
+* With the **New Look** setting on, the icon stays hidden during the countdown, so hover over the model name in the prompt box to see the minutes left. After you change the model, effort level, thinking, or fast mode, the countdown continues, but you don't see the minutes until the next response.
+
+When the countdown runs out, or right after the conversation is [compacted](#compacting-the-conversation), you see the icon without minutes until the next response. After the countdown, the cache has likely expired, so the response to your next message can be slower and more expensive while the cache rebuilds. If the five-minute lifetime keeps running out between your messages, see [Choose the TTL yourself](#choose-the-ttl-yourself).
+
 ## Subagents and the cache
 
 A [subagent](https://code.claude.com/docs/en/sub-agents.md) starts its own conversation with its own system prompt and tool set, separate from the parent's. Its first request doesn't read the parent's cache, because the two prefixes differ, and it warms a cache of its own across its turns. Subagents fall outside the main-conversation [TTL bucket](#which-ttl-each-request-gets), so they get five minutes even on a subscription until you [choose a longer one](#choose-the-ttl-yourself).

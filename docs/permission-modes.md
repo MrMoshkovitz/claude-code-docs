@@ -210,7 +210,7 @@ Each interface has its own control for switching permission modes during a sessi
 > | Auto | `auto` |
 > | Bypass permissions | `bypassPermissions` |
 >
-> **As a default**: to pin the permission mode conversations start in, set `claudeCode.initialPermissionMode` in your VS Code user settings to `default`, `manual`, `acceptEdits`, `plan`, or `bypassPermissions`. The setting doesn't accept `auto`; to start in Auto, leave it unset and pick **Auto** from the mode indicator once, as item 2 below describes. The extension starts each new conversation in the first of these that applies:
+> **As a default**: to pin the permission mode conversations start in, set `claudeCode.initialPermissionMode` in your VS Code [user or remote settings](https://code.claude.com/docs/en/vs-code-settings.md#permission-and-context-settings) to `default`, `manual`, `acceptEdits`, `plan`, or `bypassPermissions`. The setting doesn't accept `auto`; to start in Auto, leave it unset and pick **Auto** from the mode indicator once, as item 2 below describes. The extension starts each new conversation in the first of these that applies:
 >
 > 1. `claudeCode.initialPermissionMode`
 > 2. The mode you last picked from the mode indicator, if it was Manual, Accept edits, or Auto. Picking Plan or Bypass permissions applies to that conversation only
@@ -225,7 +225,7 @@ Each interface has its own control for switching permission modes during a sessi
 >
 > Bypass permissions requires the **Allow dangerously skip permissions** toggle in the extension settings. Without it, the permission mode doesn't appear in the indicator, and a `bypassPermissions` value from item 1 or item 3 starts the conversation in Manual instead. Auto from any item likewise starts the conversation in Manual when auto mode isn't available.
 >
-> See the [VS Code guide](https://code.claude.com/docs/en/vs-code.md) for extension-specific details.
+> See the [VS Code guide](https://code.claude.com/docs/en/vs-code-guide.md#switch-permission-modes) for extension-specific details.
 
 > [tab] JetBrains
 >
@@ -323,7 +323,7 @@ Accepting a plan also gives the session a [generated title](https://code.claude.
 
 ### Set plan mode as the default
 
-To make plan mode the default for a project's terminal sessions, set `defaultMode` to `plan` in `.claude/settings.json`, placed as the example under [Start in a different permission mode](#start-in-a-different-mode) shows. Conversations the [VS Code extension](https://code.claude.com/docs/en/vs-code.md) starts don't read project settings for the starting permission mode. There, set `claudeCode.initialPermissionMode` to `plan` in your VS Code user settings instead.
+To make plan mode the default for a project's terminal sessions, set `defaultMode` to `plan` in `.claude/settings.json`, placed as the example under [Start in a different permission mode](#start-in-a-different-mode) shows. Conversations the [VS Code extension](https://code.claude.com/docs/en/vs-code.md) starts don't read project settings for the starting permission mode. There, set `claudeCode.initialPermissionMode` to `plan` in your VS Code [user or remote settings](https://code.claude.com/docs/en/vs-code-settings.md#permission-and-context-settings) instead.
 
 ## Eliminate permission prompts with auto mode
 
@@ -994,7 +994,9 @@ To change what you get in each mode, set [`CLAUDE_CODE_DISABLE_DANGEROUS_RM_TIME
 * **`bypassPermissions`**: the terminal prompt has no time limit, and the VS Code chat panel asks you
 * **`auto`**: the [classifier](#eliminate-prompts-with-auto-mode) decides, in the terminal, the VS Code chat panel, `-p` runs and Agent SDK sessions
 
-Set it in the environment that starts Claude Code, such as your shell or the SDK's `env` option, not in a Claude Code settings file. For the chat panel, add it to [`claudeCode.environmentVariables`](https://code.claude.com/docs/en/vs-code#extension-settings) in VS Code's own user `settings.json`, then start a new conversation:
+Set it in the environment that starts Claude Code, such as your shell or the SDK's `env` option, not in a Claude Code settings file.
+
+For the chat panel, add the variable to [`claudeCode.environmentVariables`](https://code.claude.com/docs/en/vs-code-settings#extension-settings) in VS Code's own user `settings.json`, then start a new conversation:
 
 ```json theme={null}
 {

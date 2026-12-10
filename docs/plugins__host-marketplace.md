@@ -86,7 +86,7 @@ ln -s ../../shared-plugin/skills/foo ./skills/foo
 
 ## Distribute through organization settings
 
-On a Team or Enterprise plan, you can also distribute the marketplace through [**Organization settings > Plugins & skills**](https://claude.ai/admin-settings/skills?tab=marketplaces), or the **Marketplaces** page in the newer layout. Organization sync reads the repository through your organization's GitHub or GitLab connection on claude.ai, so your users' git credentials aren't involved.
+On a Team or Enterprise plan, you can also distribute the marketplace through the [**Marketplaces** tab or page in **Organization settings**](https://claude.ai/admin-settings/skills?tab=marketplaces). Organization sync reads the repository through your organization's GitHub or GitLab connection on claude.ai, so your users' git credentials aren't involved.
 
 Organization sync is stricter about the repository than `/plugin marketplace add` is:
 
@@ -367,7 +367,7 @@ Users can install or update the plugin inside a Claude Code session in a termina
 
 * **Terminal session**: from the plugin's own view in `/plugin`.
 * **Shell**: with `claude plugin install` or `claude plugin update`.
-* **VS Code extension**: from the [**Manage plugins** dialog](https://code.claude.com/docs/en/vs-code.md#manage-plugins), with version 2.1.290 or later of the extension.
+* **VS Code extension**: from the [**Manage plugins** dialog](https://code.claude.com/docs/en/vs-code-guide.md#manage-plugins), with version 2.1.290 or later of the extension.
 
 In a non-interactive shell, pass [`--yes`](https://code.claude.com/docs/en/plugins/cli-reference#plugin-install) to accept the command. To accept only the command that a previous `--json` run displayed, pass [`--accept-command`](https://code.claude.com/docs/en/plugins/cli-reference#plugin-install) with the `sha256` the run reported.
 

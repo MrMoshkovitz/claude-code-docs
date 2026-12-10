@@ -119,7 +119,7 @@ Pick the tab for where you run Claude Code.
 >
 > Choose a [scope](#choose-an-install-scope): **Install for you**, **Install for this project**, or **Install locally**.
 >
-> Your changes apply to open sessions without a restart. See [Manage plugins in VS Code](https://code.claude.com/docs/en/vs-code.md#manage-plugins).
+> To configure, turn off, or uninstall a plugin later, see [Manage plugins in VS Code](#manage-plugins-in-vs-code).
 
 > [tab] Cloud session
 >
@@ -160,7 +160,7 @@ If Claude Code reports that a plugin enabled in the repository's `.claude/settin
 Your claude.ai account is a separate source of plugins, alongside the marketplaces you install from:
 
 * **What arrives**: every plugin you turn on for your claude.ai account, and every plugin your organization turns on for its members. In a terminal session they sync in the background each time you start Claude Code while signed in with that account; in Cowork sessions they download when the session starts.
-* **Where you see them**: in `/plugin` and `claude plugin list` under the ID `<name>@synced`. You can turn one off at your own scope unless your organization requires it.
+* **Where you see them**: in `/plugin`, and in `claude plugin list` under the ID `<name>@synced`. You can turn one off at your own scope unless your organization requires it.
 * **What doesn't go the other way**: plugins you install with `/plugin` or `claude plugin install` stay on this machine and aren't added to your claude.ai account.
 
 For sync timing, sign-in requirements, and turning sync off, see [Plugins synced from claude.ai](https://code.claude.com/docs/en/plugins/loading.md#synced-plugins).
@@ -302,7 +302,7 @@ When you close the `/plugin` panel with pending changes you made in it, Claude C
 
 ### Manage plugins synced from claude.ai
 
-The **Installed** tab in `/plugin` also lists the [plugins synced from your claude.ai account](https://code.claude.com/docs/en/plugins/loading.md#synced-plugins), with `synced` as their source. Synced plugins appear in terminal sessions on Claude Code v2.1.273 or later.
+The **Installed** tab in `/plugin` also lists the [plugins synced from your claude.ai account](https://code.claude.com/docs/en/plugins/loading.md#synced-plugins). Synced plugins appear in terminal sessions on Claude Code v2.1.273 or later.
 
 * **Enable or disable**: use the **Installed** tab, unless your organization marked the plugin as required.
 * **Remove**: turn the plugin off on claude.ai.
@@ -392,6 +392,33 @@ You can also list, update, and remove marketplaces with commands, from your shel
 | Remove a marketplace | `claude plugin marketplace remove <name>` | `/plugin marketplace remove <name>` |
 
 Removing a marketplace can [uninstall the plugins you installed from it](https://code.claude.com/docs/en/plugins/cli-reference.md#plugin-marketplace-remove). The **Remove marketplace** option in the **Marketplaces** tab lists those plugins before you confirm.
+
+## Manage plugins in VS Code
+
+To manage plugins in the [VS Code extension](https://code.claude.com/docs/en/vs-code.md), type `/plugins` in the prompt box to open the plugins dialog. Changes you make there apply to the sessions open in that VS Code window.
+
+### Configure a plugin in VS Code
+
+Once the install finishes, a form asks for the plugin's required [configuration options](https://code.claude.com/docs/en/plugins/components.md#user-configuration) that aren't set yet and have no default. To set or change any option, click the **Configure options** gear icon on the plugin's row. If the row has a **More actions** (three dots) button instead, select **Configure options** from its menu.
+
+Sensitive text fields are masked, and a secret you saved earlier shows **(unchanged)**. Leave the field blank to keep the saved value. After you save changes in the form that **Configure options** opens, the open sessions reload their plugins and the plugins dialog shows **Restart Claude to apply plugin changes**.
+
+### Turn off or uninstall a plugin in VS Code
+
+To turn a plugin off, type `/plugins` and use the toggle on its row in the **Plugins** tab. If your project's shared `.claude/settings.json` turns the plugin on, the VS Code extension asks first. Select **Disable for me** to turn it off only for you, or **Disable for everyone** to change that file.
+
+How you uninstall a plugin from the [scope](#choose-an-install-scope) shown on its row depends on the [**New Look** setting](https://code.claude.com/docs/en/vs-code-settings.md#turn-the-new-look-on-or-off):
+
+* **Setting on**: select **More actions > Uninstall** on the row
+* **Setting off**: click the trash icon on the row
+
+### Manage marketplaces in VS Code
+
+To add, update, or remove a marketplace, type `/plugins` and open the **Marketplaces** tab:
+
+* Enter a GitHub repository, URL, or local path to add a marketplace
+* Click the refresh icon to update a marketplace's plugin list
+* Click the trash icon to remove a marketplace. Before you confirm, check the installed plugins the prompt names, because removing the marketplace can [uninstall them](#manage-marketplaces)
 
 ## Next steps
 
