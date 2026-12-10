@@ -1056,7 +1056,7 @@ When the runner has exited right after starting several times in a row, stop and
 * **The combination of flags**: the [Anthropic git proxy](#use-the-anthropic-git-proxy) requires `--capacity 1`. The recipes on this page use a higher capacity, so lower it when you add the proxy to one of them.
 * **What the service's environment can reach**: if the runner starts by hand and fails under your supervisor, compare the user, the home directory, the `PATH`, and the memory limit. `--configure-git` and the Anthropic git proxy need git on the `PATH` and a writable `~/.gitconfig`.
 * **The environment secret**: if you revoked the secret or mistyped it, the runner prints a line that contains `RegisterRunner auth failed`.
-* **The environment's Activity tab**: open the environment and select **Activity**. If new runners keep appearing there and none picks up work, your supervisor is restarting the runner.
+* **The environment's Activity tab**: open the environment on the [**Cloud environments** page](https://claude.ai/admin-settings/cloud-environments), select **Activity**, then select the **Runners** view. If new runners keep appearing there and none picks up work, your supervisor is restarting the runner.
 
 For guided diagnosis on the runner host, run the [doctor subcommand](#troubleshooting).
 

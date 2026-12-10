@@ -329,8 +329,6 @@ To avoid these, cover every path with root rules that have no `if`, as the first
 
 An approval can count when an account with write access gives it in a GitHub review or an [`@claude approve`](https://code.claude.com/docs/en/approvals-pull-requests#comment-commands-for-approvals) comment. It has to be on the latest commit, or on an earlier one that [still counts](#earlier-approvals-after-a-new-push).
 
-While a person with write access requests changes on a pull request that has a covered file, the **Claude Approvals** check normally reads **Changes requested** once nothing else holds it.
-
 ### Whether a pull request's author counts
 
 On a pull request that a person with write access opened, the author can fill one seat without approving, in a set that admits them. Except on [a fork's or an outside contributor's pull request](https://code.claude.com/docs/en/approvals-pull-requests.md#pull-requests-from-forks-and-outside-contributors), the author alone can meet `seats: 1`. `seats: 2` can be the author and one more person.
