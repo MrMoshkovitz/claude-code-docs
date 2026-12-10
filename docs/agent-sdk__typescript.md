@@ -2643,6 +2643,7 @@ type HookEvent =
   | "SessionEnd"
   | "Stop"
   | "StopFailure"
+  | "Interrupt"
   | "SubagentStart"
   | "SubagentStop"
   | "PreCompact"
@@ -2712,6 +2713,7 @@ type HookInput =
   | SessionEndHookInput
   | StopHookInput
   | StopFailureHookInput
+  | InterruptHookInput
   | SubagentStartHookInput
   | SubagentStopHookInput
   | PreCompactHookInput
@@ -2905,6 +2907,21 @@ type StopFailureHookInput = BaseHookInput & {
   last_assistant_message?: string;
 };
 ```
+
+#### `InterruptHookInput`
+
+An `Interrupt` callback receives the source of the interrupt and the reason for it. Requires Agent SDK v0.3.335 or later.
+
+```typescript theme={null}
+type InterruptHookInput = BaseHookInput & {
+  hook_event_name: "Interrupt";
+  source: "user" | "session" | "system";
+  reason: "stop" | "permission_denied" | "rewind" | "other";
+  via?: "terminal" | "client";
+};
+```
+
+For what each value means, see [Interrupt input](https://code.claude.com/docs/en/hooks.md#interrupt-input).
 
 #### `SubagentStartHookInput`
 
