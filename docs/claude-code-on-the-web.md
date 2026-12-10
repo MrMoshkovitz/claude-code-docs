@@ -115,7 +115,9 @@ If Claude asks a question and the session sits idle, you can still answer when y
 claude --permission-mode plan
 ```
 
-In plan mode, Claude reads files, runs commands to explore, and proposes a plan without editing source code. Once you're satisfied, save the plan to the repo, commit, and push so the cloud VM can clone it. Then start a cloud session for autonomous execution:
+In plan mode, Claude reads files, runs commands to explore, and proposes a plan before starting the work. Once you're satisfied, save the plan to the repo, commit, and push so the cloud VM can clone it.
+
+Then start a cloud session for autonomous execution:
 
 ```bash theme={null}
 claude --cloud "Execute the migration plan in docs/migration-plan.md"

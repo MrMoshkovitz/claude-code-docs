@@ -580,11 +580,13 @@ This manifest asks for an endpoint and a token:
     "api_url": {
       "type": "string",
       "title": "API URL",
+      "required": true,
       "description": "Base URL of your team's API"
     },
     "api_token": {
       "type": "string",
       "title": "API token",
+      "required": true,
       "description": "Token for your team's API",
       "sensitive": true
     }
@@ -594,11 +596,10 @@ This manifest asks for an endpoint and a token:
 
 ### When the configuration dialog appears
 
-The dialog is part of the interactive `/plugin` interface. When the user does any of the following, it opens for any option that isn't set yet:
+The configuration dialog opens when the user does either of the following in a session:
 
-* Installs the plugin in `/plugin`
-* Runs `/plugin install <plugin>@<marketplace>` inside a session
-* Enables the plugin from the **Installed** tab in `/plugin`
+* Installs the plugin with `/plugin` or `/plugin install`, and an option marked `required` has no `default` value and isn't set yet
+* Enables the plugin from the **Installed** tab in `/plugin`, and any option isn't set yet
 
 To open the same dialog at any time, the user runs `/plugin configure <plugin>@<marketplace>`.
 

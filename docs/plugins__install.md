@@ -29,14 +29,20 @@ Pick the tab for where you run Claude Code.
 
 > [tab] Terminal
 >
-> Start Claude Code with `claude` in your project, then:
->
-> **1. Open the plugin's details with the install command**
->
-> Run `/plugin install` with the plugin's name and marketplace. In a session, this command doesn't install right away: it opens the `/plugin` panel on that plugin's details so you can review it and choose a scope first.
+> Start Claude Code with `claude` in your project. To install at [user scope](#choose-an-install-scope) without a confirmation step, type `/plugin install` with the plugin's name and marketplace, or pick the plugin from the command's suggestion list. Requires Claude Code v2.1.339 or later.
 >
 > ```text theme={null}
 > /plugin install commit-commands@claude-plugins-official
+> ```
+>
+> If installing the plugin runs a command, see [when the command runs without a prompt](https://code.claude.com/docs/en/plugins/host-marketplace.md#how-users-accept-a-headershelper-command). To review the plugin and choose a scope first, follow these steps:
+>
+> **1. Open the plugin's details with the install command**
+>
+> Run `/plugin install` with the plugin's name alone, without picking a suggestion. If several marketplaces list that name, check the **Marketplace** row in the details pane.
+>
+> ```text theme={null}
+> /plugin install commit-commands
 > ```
 >
 > To browse instead, run `/plugin` with no plugin name: the panel opens on the **Discover** tab, which lists the plugins from your marketplaces, and you can type to search, then press **Enter** on a plugin to open its details.
@@ -47,7 +53,7 @@ Pick the tab for where you run Claude Code.
 >
 > * **Will install**: the commands, agents, skills, hooks, and MCP and LSP servers the plugin adds.
 > * **Last updated**: shown for a plugin in Anthropic's official marketplace.
-> * **Context cost**: for a plugin in Anthropic's official marketplace, two token estimates. **Every turn** is what the plugin adds to each message you send, and **When invoked** is what its skills and agents add once Claude loads them. The estimates appear when you open the plugin by naming its marketplace, as the step 1 command does, or from the **Marketplaces** tab. The details pane you reach from the **Discover** list doesn't show them.
+> * **Context cost**: for a plugin in Anthropic's official marketplace, two token estimates. **Every turn** is what the plugin adds to each message you send, and **When invoked** is what its skills and agents add once Claude loads them. To see the estimates, open the plugin from the **Marketplaces** tab in `/plugin`.
 >
 > Plugins from a local or custom marketplace can show `Components will be discovered at installation` instead.
 >
@@ -179,7 +185,7 @@ claude plugin install formatter@your-org --scope project
 
 In a terminal, the command prints `Installed plugin: formatter@your-org (scope: project)` when it finishes.
 
-Some plugins install by running a command that their marketplace names, called a [`command` source](https://code.claude.com/docs/en/plugins/marketplace-reference#command-plugin-source). Claude Code shows you that command and asks you to accept it before it runs. A script has no one to answer that prompt, so pass `--yes` there to accept it.
+Some plugins install by running a command that their marketplace names, called a [`command` source](https://code.claude.com/docs/en/plugins/marketplace-reference#command-plugin-source). `claude plugin install` shows you that command and asks you to accept it before it runs. A script has no one to answer that prompt, so pass `--yes` there to accept it.
 
 For the other `claude plugin install` flags, see [plugin install](https://code.claude.com/docs/en/plugins/cli-reference.md#plugin-install).
 
@@ -220,7 +226,7 @@ Run `/plugin install` in a Claude Code session with the plugin and the source. R
 /plugin install deploy-helper --marketplace your-org/plugins
 ```
 
-If you haven't added that marketplace yet, Claude Code shows the source it resolved and asks you to confirm before adding it. Once the marketplace is added, the plugin's details open and you choose an [installation scope](#install-a-plugin). If the source matches a marketplace you've already added, Claude Code skips the confirmation and opens the plugin's details in that marketplace.
+On v2.1.339 or later, if you type the command with a git address such as `owner/repo`, the plugin installs at user scope without a confirmation step. On earlier versions, or with a local path or a hosted `marketplace.json` URL, you confirm a marketplace you haven't added yet. Then you choose an [install scope](#choose-an-install-scope) in the plugin's details.
 
 #### Add and install from your shell
 
@@ -244,7 +250,7 @@ Type `/plugin install` yourself, then type or paste the address, as in this exam
 /plugin install your-org/deploy-helper
 ```
 
-If you paste that whole command, you see [`Marketplace "<name>" not found`](https://code.claude.com/docs/en/plugins/troubleshooting#marketplace-not-found). When the repository holds one plugin, Claude Code installs it at [user scope](#choose-an-install-scope) and runs `/reload-plugins`. With several plugins, you see their names. Install one with `/plugin install <plugin>@<marketplace>`.
+When the repository holds one plugin, Claude Code installs it at [user scope](#choose-an-install-scope) and runs `/reload-plugins`. With several plugins, you see their names. Install one with `/plugin install <plugin>@<marketplace>`.
 
 ### Add a private marketplace
 

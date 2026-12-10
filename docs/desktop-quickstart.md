@@ -113,7 +113,7 @@ You've made your first edit. For the full reference on everything Desktop can do
 * **Auto**: a classifier reviews actions in the background and blocks the risky ones instead of asking you.
 * **Manual**: Claude asks before editing files or running commands.
 * **Accept edits**: Claude auto-accepts file edits for faster iteration.
-* **Plan**: Claude proposes an approach without editing any files, which is useful before a large refactor.
+* **Plan**: Claude proposes an approach before starting the work, which is useful before a large refactor.
 
 **Add plugins for more capabilities.** Install [plugins](https://code.claude.com/docs/en/desktop.md#install-plugins) that add skills, agents, MCP servers, and more.
 

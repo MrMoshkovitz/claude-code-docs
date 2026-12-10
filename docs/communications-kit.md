@@ -169,8 +169,8 @@ surprised you. That feedback decides how we roll it out to everyone else.
 
 One extra thing for pilots: on your first multi-file change, press Shift+Tab
 until you see "plan". Claude will lay out what it intends to do
-without editing your source. It is the fastest way to calibrate how much to
-trust it.
+before starting the work. Reading that plan is the fastest way to calibrate how much to
+trust Claude.
 ```
 
 ### Champion recruitment DM
@@ -302,7 +302,7 @@ it to ship. You shouldn't have to pick one forever.
 `default` setting value) asks before file edits and most shell commands, *acceptEdits* lets file
 edits and common filesystem commands
 flow through while still checking before other shell commands, and *plan*
-researches and proposes changes without editing your source. Plan mode is
+researches and proposes changes before starting the work. Plan mode is
 the trust-builder, so start there for anything touching multiple files.
 
 *Try it now:* on your next refactor, hit Shift+Tab until you see "plan",

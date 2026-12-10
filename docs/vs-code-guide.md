@@ -12,6 +12,8 @@ Once you [install the VS Code extension](https://code.claude.com/docs/en/vs-code
 
 The VS Code extension adds a chat panel where you talk with Claude, a list of your sessions, and icons that open them.
 
+**Hover over a numbered part to see what it does.**
+
 ![VS Code window with seven numbered parts: Activity Bar Claude icon, sessions list, editor Claude icon, chat panel, Session history button, prompt box, and Status Bar entry](https://mintcdn.com/claude-code/ixJJjRL6jU0loJl0/images/vs-code-window-parts.png?fit=max\&auto=format\&n=ixJJjRL6jU0loJl0\&q=85\&s=9beb86c5392ce34b9ecf911a98bbcc81)
 
 The following table describes each numbered part:

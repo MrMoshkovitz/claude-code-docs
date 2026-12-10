@@ -34,7 +34,7 @@ In a terminal Claude Code session, install from the [official Anthropic marketpl
 * **VS Code extension**: install from the [**Manage plugins** dialog](https://code.claude.com/docs/en/vs-code-guide.md#manage-plugins)
 * **Cloud sessions**: a cloud session doesn't load plugins from your user settings, as [What carries over from your setup](https://code.claude.com/docs/en/cloud-environments.md#what-carries-over-from-your-setup) explains. For plugins your organization distributes through managed settings, see [Manage plugins for your organization](https://code.claude.com/docs/en/plugins/org.md)
 
-The terminal install prompts for a scope. Choose user scope to write the plugin to your user settings, so it loads in every new local session you start on this machine.
+If you're asked for a [scope](https://code.claude.com/docs/en/plugins/install.md#choose-an-install-scope), choose user scope so the plugin loads in every new local session you start on this machine.
 
 If the install fails, match the message Claude Code reports:
 
