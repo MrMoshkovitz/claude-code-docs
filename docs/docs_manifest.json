@@ -1072,8 +1072,8 @@
     "pr-steward-troubleshooting.md": {
       "original_url": "https://code.claude.com/docs/en/pr-steward-troubleshooting",
       "original_md_url": "https://code.claude.com/docs/en/pr-steward-troubleshooting.md",
-      "hash": "738079bc7292e192cc792b730f26fce8e1c7026060e0086d98cce2c4ae5562ad",
-      "last_updated": "2026-12-11T03:03:05.939524"
+      "hash": "6eab315fdbeee392ec5d75ef4d626d3b60bca4a12a4108e443382bf8cd7fded2",
+      "last_updated": "2026-12-12T03:02:58.759254"
     },
     "prompt-caching.md": {
       "original_url": "https://code.claude.com/docs/en/prompt-caching",
@@ -1365,8 +1365,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-12T00:06:03.065587",
-    "fetch_duration_seconds": 131.715717,
+    "last_fetch_completed": "2026-12-12T03:03:24.644889",
+    "fetch_duration_seconds": 122.247387,
     "total_pages_discovered": 227,
     "pages_fetched_successfully": 228,
     "pages_failed": 0,
@@ -1376,7 +1376,7 @@
     "total_files": 227,
     "fetch_tool_version": "3.0"
   },
-  "last_updated": "2026-12-12T00:06:03.065609",
+  "last_updated": "2026-12-12T03:03:24.644921",
   "base_url": "https://raw.githubusercontent.com/MrMoshkovitz/claude-code-docs/main/docs/",
   "github_repository": "MrMoshkovitz/claude-code-docs",
   "github_ref": "main",
