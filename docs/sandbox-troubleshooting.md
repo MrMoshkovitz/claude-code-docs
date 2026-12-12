@@ -172,9 +172,10 @@ With Bash sandboxing on, a sandboxed command can fail when it writes outside the
 
 ### `Read-only file system`, `Device or resource busy`, or `Operation not permitted` when writing a file
 
-**What to do:** find the path that the command tried to write to. These fixes cover a path outside the writable folders and a protected path:
+**What to do:** find the path that the command tried to write to. These fixes cover a hidden credential folder, another folder outside the writable folders, and a protected path:
 
-* **Outside the writable folders**: add the folder to the [`sandbox.filesystem.allowWrite` list](https://code.claude.com/docs/en/sandbox-setup#allow-writes-to-another-folder). On Linux and WSL2, make sure the folder exists.
+* **A [hidden credential folder](https://code.claude.com/docs/en/sandbox-reference.md#credentials-hidden-by-default), such as `~/.aws`**: run the command outside Claude Code.
+* **Another folder outside the writable folders**: add the folder to the [`sandbox.filesystem.allowWrite` list](https://code.claude.com/docs/en/sandbox-setup#allow-writes-to-another-folder). On Linux and WSL2, make sure the folder exists.
 * **A [protected path](https://code.claude.com/docs/en/sandbox-reference.md#protected-paths)**: edit that file outside Claude Code.
 
 ### Writes to an allowed path fail when your home directory is behind a symlink
