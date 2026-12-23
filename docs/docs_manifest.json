@@ -988,8 +988,8 @@
     "plugins__mods__interface.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/mods/interface",
       "original_md_url": "https://code.claude.com/docs/en/plugins/mods/interface.md",
-      "hash": "c195b1ac3ea965b7cb51d8392557abd2a683b5c20ea737a04c8d4641be1d7c80",
-      "last_updated": "2026-12-18T21:25:03.835787"
+      "hash": "33c91b4cd71914f969c2be3b40880ccded707deb2766edc7996eb85e6ebe1f79",
+      "last_updated": "2026-12-23T15:02:41.646791"
     },
     "plugins__mods__overview.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/mods/overview",
@@ -1419,8 +1419,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-23T12:04:01.280771",
-    "fetch_duration_seconds": 126.35751,
+    "last_fetch_completed": "2026-12-23T15:03:21.403470",
+    "fetch_duration_seconds": 133.154935,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 237,
     "pages_failed": 0,
@@ -1430,7 +1430,7 @@
     "total_files": 236,
     "fetch_tool_version": "3.0"
   },
-  "last_updated": "2026-12-23T12:04:01.280803",
+  "last_updated": "2026-12-23T15:03:21.403499",
   "base_url": "https://raw.githubusercontent.com/MrMoshkovitz/claude-code-docs/main/docs/",
   "github_repository": "MrMoshkovitz/claude-code-docs",
   "github_ref": "main",
