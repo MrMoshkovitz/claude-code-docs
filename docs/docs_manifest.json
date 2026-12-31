@@ -1419,8 +1419,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-31T06:04:27.964522",
-    "fetch_duration_seconds": 129.530071,
+    "last_fetch_completed": "2026-12-31T09:03:30.250328",
+    "fetch_duration_seconds": 126.720449,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 237,
     "pages_failed": 0,
@@ -1430,7 +1430,7 @@
     "total_files": 236,
     "fetch_tool_version": "3.0"
   },
-  "last_updated": "2026-12-31T06:04:27.964555",
+  "last_updated": "2026-12-31T09:03:30.250352",
   "base_url": "https://raw.githubusercontent.com/MrMoshkovitz/claude-code-docs/main/docs/",
   "github_repository": "MrMoshkovitz/claude-code-docs",
   "github_ref": "main",
